@@ -26,7 +26,7 @@ const ContactLinks = () => {
         </a>
       ))}
       <a
-        href="/resume.pdf"
+        href="/Ze%20Yen%20Resume.pdf"
         download="Ze Yen Resume.pdf"
         className="border border-term-green bg-term-green/[0.06] text-term-green text-xs px-[18px] py-[11px] rounded-lg transition-colors hover:bg-term-green/[0.12]"
       >
