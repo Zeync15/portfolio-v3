@@ -9,6 +9,22 @@ type ProjectProps = {
 
 export const ProjectsList: ProjectProps[] = [
   {
+    title: "Note Taking App",
+    tech: "React, Supabase, PWA",
+    slug: "note-taking-app",
+    img: "/assets/projects/note-taking-app.jpg",
+    demo: "https://note-taking-app-zy-demo.vercel.app/",
+    code: "https://github.com/Zeync15/note-taking-app",
+  },
+  {
+    title: "Financial App",
+    tech: "React, Ant Design, Supabase",
+    slug: "financial-app",
+    img: "/assets/projects/financial-app.jpg",
+    demo: "https://financial-app-zy-demo.vercel.app/",
+    code: "https://github.com/Zeync15/financial-app",
+  },
+  {
     title: "Exchange Rate",
     tech: "React, Tailwind, React Table",
     slug: "exchange-rate",

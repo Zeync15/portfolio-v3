@@ -21,7 +21,7 @@ const ProjectItem = ({ title, tech, slug, img, demo, code }: ProjectItemProps) =
           alt={title}
           width={640}
           height={360}
-          className="w-full h-full object-cover grayscale-[0.7] brightness-[0.7] transition-all duration-300 group-hover:grayscale-0 group-hover:brightness-100"
+          className="w-full h-full object-cover"
         />
       </div>
       <div className="px-[22px] py-5 flex flex-col gap-2.5">
