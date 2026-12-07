@@ -20,7 +20,7 @@ export const ExperienceItemsList: ExperienceItemsProps[] = [
         projectName: "Consumer Platform",
         projectDetails: [
           "Own frontend delivery across 4 applications — 2 consumer platforms, a partner portal, and a CMS — as 1 of 5 developers under a team lead",
-          "Merged 267 pull requests in six months, about a third of the team's frontend output",
+          "Merged 347 pull requests in the first year, over a third of the team's frontend output",
           "Built on React 19, TypeScript, Tailwind v4, TanStack Query and Zustand in a multi-brand Turborepo monorepo",
           "Partnered with the product designer on a shared design system, enforced in code as one token set for colour, buttons, and alerts",
         ],
@@ -30,8 +30,18 @@ export const ExperienceItemsList: ExperienceItemsProps[] = [
         projectDetails: [
           "Built the catalogue home, in-place search, and category, provider and theme pages on live APIs",
           "Built a live activity feed over server-sent events, highlighting each new entry as it arrives",
-          "Built mini player and picture-in-picture playback, keeping sessions alive while users browse the catalogue",
+          "Built show pages and a recently played row in the lobby",
           "Let guests try content in demo mode, and let a second browser tab reuse a live session",
+        ],
+      },
+      {
+        projectName: "Content Integration & Player",
+        projectDetails: [
+          "Integrated third-party providers into one player, with mini player and picture-in-picture playback that keeps sessions alive while users browse",
+          "Added a Demo / Live switch mid-session; guests are sent to sign in before live play",
+          "Limited each title's currency list to what it supports, keeping the chosen currency across a refresh",
+          "Framed providers' HTML launch pages in isolation, so their scripts can't reach the app's storage or page",
+          "On phones, launched titles docked with tap-to-fullscreen, and gave guests a preview page first",
         ],
       },
       {
@@ -41,6 +51,8 @@ export const ExperienceItemsList: ExperienceItemsProps[] = [
           "Supported email or username, social, Telegram and wallet sign-in, with inline errors mapped from backend codes",
           "Built email verification with a resend countdown, gating payments until it is done",
           "Added two-factor authentication setup and reset, phone verification, and 2FA before a new payout address is saved",
+          "Added one-time-code login by email, with a resend countdown and a fallback when password login is locked",
+          "Let users see and end their active sessions",
         ],
       },
       {
@@ -58,6 +70,9 @@ export const ExperienceItemsList: ExperienceItemsProps[] = [
           "Built the account hub — overview, wallet, transactions and settings — with filtered history, paging and Excel export",
           "Built the loyalty, rewards and referral pages, with claiming wired to the backend",
           "Built public profiles that follow each user's privacy settings",
+          "Integrated promo codes: redeeming, accepting assigned codes, redeemed history, and boosted reward rates",
+          "Built achievements with live badges on the account overview and public profiles",
+          "Added tiered bonus claims, and live chat for signed-in users that clears on logout",
         ],
       },
       {
@@ -74,6 +89,9 @@ export const ExperienceItemsList: ExperienceItemsProps[] = [
         projectDetails: [
           "Introduced the first analytics coverage on a platform that had none, implementing GA4 through GTM",
           "Defined the event schema for the full conversion funnel, from homepage view to signup and first purchase",
+          "Grew the tracking plan to 29 GA4 events across sign-up, login, payments, payouts and launches, with failure reasons mapped from backend error codes",
+          "Set loyalty tier, sign-up date and payment status as GA user properties, cleared on logout",
+          "Made every route declare its analytics page name, enforced by the type check",
           "Added Consent Mode v2 by region, and kept sign-in and reset tokens out of every URL sent to Google",
           "Generated the GTM container from the app's own event list, and wrote a handover guide for the next owner",
         ],
